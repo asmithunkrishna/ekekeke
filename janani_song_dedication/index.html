@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fbf8ff">
+<title>For Janani ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#202431;--muted:#7c8190;--blue:#4778df;--pink:#f4c9df;--lav:#d9d2ff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"DM Sans",sans-serif;background:radial-gradient(circle at 8% 78%,#f7d9ed 0,transparent 23%),radial-gradient(circle at 96% 12%,#d9d7ff 0,transparent 25%),#fafbff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#c8c5e8 0.7px,transparent .7px);background-size:22px 22px;opacity:.22}
+nav{width:min(1050px,calc(100% - 32px));height:62px;margin:16px auto 0;padding:0 22px;border:1px solid #ffffffd9;border-radius:18px;background:#ffffffd9;backdrop-filter:blur(14px);box-shadow:0 8px 24px #20243a12;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
+.brand{font-family:"Caveat",cursive;font-size:28px;font-weight:600;letter-spacing:.2px}.brand span{color:#6b5ad7}
+.nav-note{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+main{width:min(700px,calc(100% - 28px));margin:74px auto 60px;position:relative;z-index:1}
+.paper{padding:44px 48px 38px;border:1px solid #fff;border-radius:34px;background:#ffffffc9;backdrop-filter:blur(18px);box-shadow:0 22px 65px #30344b12;text-align:center}
+h1{font-size:clamp(30px,5vw,43px);font-weight:500;letter-spacing:-1.8px;margin:0 0 8px}
+.script{font-family:"Caveat",cursive;color:var(--blue);font-size:clamp(35px,6vw,49px);font-weight:500}
+.sub{color:var(--muted);line-height:1.7;margin:8px auto 26px;max-width:450px;font-size:15px}
+.photo-wrap{position:relative;width:min(100%,470px);margin:0 auto 22px;padding:9px;background:white;border-radius:22px;box-shadow:0 12px 30px #2b31501a;transform:rotate(-1deg)}
+.photo-wrap:after{content:"♡";position:absolute;right:-14px;top:-19px;font-size:42px;color:#df83ae;transform:rotate(12deg)}
+.photo-wrap img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:15px}
+.photo-caption{font-family:"Caveat",cursive;color:#77758c;font-size:23px;margin:0 0 27px}
+.player{max-width:470px;margin:0 auto 28px;padding:17px 19px;border-radius:18px;background:linear-gradient(120deg,#171a24,#29283a);color:white;text-align:left;box-shadow:0 12px 24px #22243a25}
+.track-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.track-title{font-weight:700;font-size:14px}.track-sub{font-size:11px;color:#c4c5d1;margin-top:4px}
+.play{border:0;width:42px;height:42px;border-radius:50%;background:white;color:#242638;font-size:17px;cursor:pointer;flex-shrink:0}
+.wave{height:35px;display:flex;align-items:center;justify-content:center;gap:3px;margin-top:10px}
+.wave i{display:block;width:5px;border-radius:8px;background:linear-gradient(#b7a6ff,#f0b6d8);height:var(--h);opacity:.78;animation:pulse 1s ease-in-out infinite alternate;animation-play-state:paused}
+.player.playing .wave i{animation-play-state:running}
+.wave i:nth-child(3n){animation-delay:.2s}.wave i:nth-child(4n){animation-delay:.4s}
+@keyframes pulse{to{transform:scaleY(.55);opacity:1}}
+.progress{height:3px;border-radius:8px;background:#ffffff35;margin-top:6px;overflow:hidden}.progress span{display:block;height:100%;width:0;background:#e5b8ee}
+.from{font-size:10px;color:#8a8e9a;letter-spacing:.15em;font-weight:700;margin:10px 0 4px}.sender{font-size:13px;font-weight:700;margin-bottom:18px}
+.letter{font-family:"Caveat",cursive;font-size:clamp(25px,4vw,32px);line-height:1.45;color:#30313b;max-width:510px;margin:0 auto;white-space:pre-line}
+.signoff{font-family:"Caveat",cursive;font-size:25px;color:#6b5ad7;margin-top:22px}
+.footer{color:#a0a2ad;font-size:11px;margin-top:28px}
+.float{position:fixed;z-index:0;pointer-events:none;color:#e9a9cc;opacity:.55;animation:drift 9s ease-in-out infinite}
+.f1{left:7%;top:28%;font-size:25px}.f2{right:8%;top:48%;font-size:20px;animation-delay:2s}.f3{left:14%;bottom:10%;font-size:18px;animation-delay:4s}
+@keyframes drift{50%{transform:translateY(-18px) rotate(12deg)}}
+.overlay{position:fixed;inset:0;z-index:5;background:#1e2030a8;backdrop-filter:blur(9px);display:grid;place-items:center;padding:22px;transition:opacity .35s}
+.overlay.hidden{opacity:0;pointer-events:none}
+.open-card{width:min(390px,100%);padding:34px 28px;text-align:center;border-radius:26px;background:#fff;box-shadow:0 25px 80px #0003}
+.open-card .heart{font-size:35px;color:#d879a9}.open-card h2{font-family:"Caveat",cursive;font-size:37px;font-weight:500;margin:7px 0}.open-card p{color:var(--muted);font-size:13px;line-height:1.6}
+.open-btn{border:0;border-radius:99px;background:#222638;color:white;padding:13px 25px;font:600 13px "DM Sans";cursor:pointer;margin-top:9px}
+@media(max-width:600px){nav{height:56px;padding:0 16px}.nav-note{font-size:10px}main{margin:35px auto}.paper{padding:30px 18px 28px;border-radius:25px}.sub{font-size:14px}.photo-wrap{padding:7px}.player{padding:15px}.letter{font-size:27px}}
+</style>
+</head>
+<body>
+<nav><div class="brand"><span>♡</span> little song for us</div><div class="nav-note">made with love · just for you</div></nav>
+<div class="float f1">♡</div><div class="float f2">✧</div><div class="float f3">♡</div>
+<main>
+<section class="paper">
+  <h1>Hello, <span class="script">Janani, mah pondatti</span></h1>
+  <p class="sub">I saved a little song, a little memory, and a whole lot of affection on this page. Press play and stay for a moment. ♡</p>
+  <div class="photo-wrap"><img src="assets/our-photo.webp" alt="A photo of us together"></div>
+  <p class="photo-caption">one of my favourite memories ✿</p>
+  <div class="player" id="player">
+    <div class="track-top">
+      <div><div class="track-title">A song for you ♡</div><div class="track-sub">our little soundtrack</div></div>
+      <button class="play" id="playBtn" aria-label="Play music">▶</button>
+    </div>
+    <div class="wave" aria-hidden="true"></div>
+    <div class="progress"><span id="progress"></span></div>
+  </div>
+  <div class="from">A LITTLE MESSAGE FROM</div>
+  <div class="sender">your person</div>
+  <p class="letter">I lovee youu soo muchh dii pondatti. Nee vandhaa nalla dhaa ennoda valkai maaruchu.
+
+Unna rani maari pathupen nu namburaa la? 0807 nu anpu chat la thangoo.
+
+I lovee youu soo muchh dii. Ummah ummah. ❤️
+
+Sorry thangoo, ithana naal kashtam paduthuna. Nalla oru demon kitta mattikitan, adhu nalla dha apdi aiten nu nenakaraa? I'm really sorry babyyy.
+
+Unta sanda ya poda maten. Nee edhu sonnalum naa apdiye ketutu irupen.
+
+Un vaarthai munnal en valkai, un pinnal. ❤️</p>
+  <div class="signoff">I love you, pondatti ♡</div>
+  <div class="footer">a tiny corner of the internet, made just for you</div>
+</section>
+</main>
+<audio id="song" src="assets/our-song.mp3" preload="auto" autoplay loop></audio>
+<div class="overlay" id="overlay">
+  <div class="open-card">
+    <div class="heart">♡</div>
+    <h2>For Janani</h2>
+    <p>A little surprise is waiting for you.<br>Tap below to open it with our song.</p>
+    <button class="open-btn" id="openBtn">open my little surprise ♡</button>
+  </div>
+</div>
+<script>
+const audio=document.getElementById('song'), player=document.getElementById('player');
+const playBtn=document.getElementById('playBtn'), overlay=document.getElementById('overlay');
+const progress=document.getElementById('progress');
+const wave=document.querySelector('.wave');
+for(let i=0;i<34;i++){const bar=document.createElement('i');bar.style.setProperty('--h',(7+Math.round(Math.abs(Math.sin(i*2.17))*23))+'px');wave.appendChild(bar)}
+function sync(){const playing=!audio.paused;player.classList.toggle('playing',playing);playBtn.textContent=playing?'Ⅱ':'▶';playBtn.setAttribute('aria-label',playing?'Pause music':'Play music')}
+async function toggle(){if(audio.paused){try{await audio.play()}catch(e){playBtn.textContent='▶'}}else audio.pause();sync()}
+document.getElementById('openBtn').addEventListener('click',async()=>{overlay.classList.add('hidden');try{await audio.play()}catch(e){}sync()});
+playBtn.addEventListener('click',toggle);
+// Try audible autoplay as soon as the page loads. Browsers may block it until
+// the visitor interacts; the opening button and player remain available as fallback.
+window.addEventListener('load',async()=>{try{await audio.play();overlay.classList.add('hidden')}catch(e){/* browser autoplay policy blocked sound */}sync()});
+playBtn.addEventListener('click',toggle);
+audio.addEventListener('play',sync);audio.addEventListener('pause',sync);
+audio.addEventListener('timeupdate',()=>{if(audio.duration)progress.style.width=(audio.currentTime/audio.duration*100)+'%'});
+</script>
+</body></html>
